@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="22308000">
+<Project Type="Project" LVVersion="18008000">
 	<Item Name="Poste de travail" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -47,11 +47,11 @@
 			<Item Name="LS336_PROG_RUN.vi" Type="VI" URL="../03_PROGRAMMATEUR/LS336_PROG_RUN.vi"/>
 			<Item Name="LS336_PROG_RUN_v2.vi" Type="VI" URL="../03_PROGRAMMATEUR/LS336_PROG_RUN_v2.vi"/>
 			<Item Name="LS336_PROG_texte.vi" Type="VI" URL="../03_PROGRAMMATEUR/LS336_PROG_texte.vi"/>
-			<Item Name="MENU_READ_CONF.vi" Type="VI" URL="../04_QLA/CONFIG/MENU_READ_CONF.vi"/>
 			<Item Name="Programmateur_LS336_V2.vi" Type="VI" URL="../03_PROGRAMMATEUR/Programmateur_LS336_V2.vi"/>
 		</Item>
 		<Item Name="04_QLA" Type="Folder">
 			<Item Name="CONFIG" Type="Folder">
+				<Item Name="MENU_READ_CONF.vi" Type="VI" URL="../04_QLA/CONFIG/MENU_READ_CONF.vi"/>
 				<Item Name="MENU_WRITE_CONF.vi" Type="VI" URL="../04_QLA/CONFIG/MENU_WRITE_CONF.vi"/>
 				<Item Name="VISU_READ_CONF.vi" Type="VI" URL="../04_QLA/CONFIG/VISU_READ_CONF.vi"/>
 				<Item Name="VISU_WRITE_CONF.vi" Type="VI" URL="../04_QLA/CONFIG/VISU_WRITE_CONF.vi"/>
@@ -136,7 +136,6 @@
 			<Item Name="Type_source.ctl" Type="VI" URL="../05_SYNOPTIQUE/Type_source.ctl"/>
 		</Item>
 		<Item Name="CPA2870" Type="Folder">
-			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="CPA2870_Modbus_JH" Type="Folder">
 				<Item Name="CPA2870_Read_Alarm_state.vi" Type="VI" URL="../CPA2870/CPA2870_Modbus_JH.llb/CPA2870_Read_Alarm_state.vi"/>
 				<Item Name="CPA2870_Read_Compressor_ON.vi" Type="VI" URL="../CPA2870/CPA2870_Modbus_JH.llb/CPA2870_Read_Compressor_ON.vi"/>
@@ -155,6 +154,7 @@
 				<Item Name="CPA2870_Read_Warnings.vi" Type="VI" URL="../CPA2870/CPA2870_Modbus_JH.llb/CPA2870_Read_Warnings.vi"/>
 				<Item Name="CPA2870_Write_CP_Start_Stop.vi" Type="VI" URL="../CPA2870/CPA2870_Modbus_JH.llb/CPA2870_Write_CP_Start_Stop.vi"/>
 			</Item>
+			<Item Name="040_CTRL_Acqui_Cryo_Cooler.vi" Type="VI" URL="../CPA2870/040_CTRL_Acqui_Cryo_Cooler.vi"/>
 			<Item Name="042_Fichier_Acquisition_CPA2870.vi" Type="VI" URL="../CPA2870/042_Fichier_Acquisition_CPA2870.vi"/>
 			<Item Name="043_Fichier_Distant_CPA2870.vi" Type="VI" URL="../CPA2870/043_Fichier_Distant_CPA2870.vi"/>
 			<Item Name="CPA2870_ACQUI_fichier_creer.vi" Type="VI" URL="../CPA2870/CPA2870_ACQUI_fichier_creer.vi"/>
@@ -173,7 +173,6 @@
 			<Item Name="FGV_CPA2870_fichier_aqui.vi" Type="VI" URL="../CPA2870/FGV_CPA2870_fichier_aqui.vi"/>
 			<Item Name="FGV_CPA2870_fichier_distant.vi" Type="VI" URL="../CPA2870/FGV_CPA2870_fichier_distant.vi"/>
 			<Item Name="FGV_CPA2870_TCP.vi" Type="VI" URL="../CPA2870/FGV_CPA2870_TCP.vi"/>
-			<Item Name="040_CTRL_Acqui_Cryo_Cooler.vi" Type="VI" URL="../CPA2870/040_CTRL_Acqui_Cryo_Cooler.vi"/>
 		</Item>
 		<Item Name="Fct Generales" Type="Folder">
 			<Item Name="NI Modbus" Type="Folder">
@@ -402,52 +401,10 @@
 		<Item Name="icone_ghetto.ico" Type="Document" URL="../icone_ghetto.ico"/>
 		<Item Name="Install.bmp" Type="Document" URL="../Install.bmp"/>
 		<Item Name="Install2.bmp" Type="Document" URL="../Install2.bmp"/>
-		<Item Name="Liste_mail.txt" Type="Document" URL="../Liste_mail.txt"/>
+		<Item Name="liste_mail.txt" Type="Document" URL="../liste_mail.txt"/>
 		<Item Name="Manuel REG ACQUI CRYO 2020-03-14.pdf" Type="Document" URL="../Manuel REG ACQUI CRYO 2020-03-14.pdf"/>
-		<Item Name="RegAcquiCryo" Type="Web Service">
-			<Property Name="Bld_buildSpecName" Type="Str"></Property>
-			<Property Name="Bld_version.build" Type="Int">2</Property>
-			<Property Name="ws.autoIncrementVersion" Type="Bool">true</Property>
-			<Property Name="ws.disconnectInline" Type="Bool">true</Property>
-			<Property Name="ws.disconnectTypeDefs" Type="Bool">false</Property>
-			<Property Name="ws.guid" Type="Str">{E0FA42E4-FC13-45B0-8CB2-7738230AA316}</Property>
-			<Property Name="ws.modifyLibraryFile" Type="Bool">true</Property>
-			<Property Name="ws.privilege_role_map_size" Type="Int">0</Property>
-			<Property Name="ws.remoteDebugging" Type="Bool">false</Property>
-			<Property Name="ws.removeLibraryItems" Type="Bool">true</Property>
-			<Property Name="ws.removePolyVIs" Type="Bool">true</Property>
-			<Property Name="ws.serveDefaultDoc" Type="Bool">true</Property>
-			<Property Name="ws.SSE2" Type="Bool">true</Property>
-			<Property Name="ws.static_permissions" Type="Str"></Property>
-			<Property Name="ws.version.build" Type="Int">2</Property>
-			<Property Name="ws.version.fix" Type="Int">0</Property>
-			<Property Name="ws.version.major" Type="Int">1</Property>
-			<Property Name="ws.version.minor" Type="Int">0</Property>
-			<Item Name="Ressources Web" Type="HTTP WebResources Container">
-				<Item Name="Get Metrics-Reg_acqui-cryo.vi" Type="VI" URL="../Service Web/Get Metrics-Reg_acqui-cryo.vi">
-					<Property Name="ws.buffered" Type="Bool">true</Property>
-					<Property Name="ws.includeNameInURL" Type="Bool">true</Property>
-					<Property Name="ws.keepInMemory" Type="Bool">true</Property>
-					<Property Name="ws.loadAtStartup" Type="Bool">true</Property>
-					<Property Name="ws.method" Type="Int">1</Property>
-					<Property Name="ws.outputFormat" Type="Int">4</Property>
-					<Property Name="ws.outputType" Type="Int">1</Property>
-					<Property Name="ws.permissions" Type="Str"></Property>
-					<Property Name="ws.requireAPIKey" Type="Bool">false</Property>
-					<Property Name="ws.requiredPrivilege" Type="Str"></Property>
-					<Property Name="ws.type" Type="Int">1</Property>
-					<Property Name="ws.uri" Type="Str">:Registry</Property>
-					<Property Name="ws.useHeaders" Type="Bool">true</Property>
-					<Property Name="ws.useStandardURL" Type="Bool">false</Property>
-				</Item>
-			</Item>
-			<Item Name="VIs de démarrage" Type="Startup VIs Container"/>
-		</Item>
 		<Item Name="Variables_globales.vi" Type="VI" URL="../Variables_globales.vi"/>
 		<Item Name="Dépendances" Type="Dependencies">
-			<Item Name="user.lib" Type="Folder">
-				<Item Name="Session - Root.lvclass" Type="LVClass" URL="/&lt;userlib&gt;/_Session Fwk/Session - Root.lvclass"/>
-			</Item>
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="8.6CompatibleGlobalVar.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/config.llb/8.6CompatibleGlobalVar.vi"/>
 				<Item Name="Acquire Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Acquire Semaphore.vi"/>
@@ -464,7 +421,6 @@
 				<Item Name="Check Special Tags.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Check Special Tags.vi"/>
 				<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
 				<Item Name="Close File+.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Close File+.vi"/>
-				<Item Name="Collector.lvlib" Type="Library" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/collector/Collector.lvlib"/>
 				<Item Name="compatReadText.vi" Type="VI" URL="/&lt;vilib&gt;/_oldvers/_oldvers.llb/compatReadText.vi"/>
 				<Item Name="Convert property node font to graphics font.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Convert property node font to graphics font.vi"/>
 				<Item Name="Create Mask By Alpha.vi" Type="VI" URL="/&lt;vilib&gt;/picture/picture.llb/Create Mask By Alpha.vi"/>
@@ -487,14 +443,11 @@
 				<Item Name="Find Tag.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Find Tag.vi"/>
 				<Item Name="FixBadRect.vi" Type="VI" URL="/&lt;vilib&gt;/picture/pictutil.llb/FixBadRect.vi"/>
 				<Item Name="Flatten Pixmap.vi" Type="VI" URL="/&lt;vilib&gt;/picture/pixmap.llb/Flatten Pixmap.vi"/>
-				<Item Name="Flattened Call Chain.vi" Type="VI" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/utils/Flattened Call Chain.vi"/>
 				<Item Name="Flip and Pad for Picture Control.vi" Type="VI" URL="/&lt;vilib&gt;/picture/bmp.llb/Flip and Pad for Picture Control.vi"/>
-				<Item Name="Float to Go Format.vi" Type="VI" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/utils/Float to Go Format.vi"/>
 				<Item Name="Format Message String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Format Message String.vi"/>
 				<Item Name="General Error Handler Core CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/General Error Handler Core CORE.vi"/>
 				<Item Name="General Error Handler.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/General Error Handler.vi"/>
 				<Item Name="Get File Extension.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Get File Extension.vi"/>
-				<Item Name="Get LV Class Name.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/LVClass/Get LV Class Name.vi"/>
 				<Item Name="Get String Text Bounds.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Get String Text Bounds.vi"/>
 				<Item Name="Get Text Rect.vi" Type="VI" URL="/&lt;vilib&gt;/picture/picture.llb/Get Text Rect.vi"/>
 				<Item Name="GetHelpDir.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/GetHelpDir.vi"/>
@@ -504,19 +457,14 @@
 				<Item Name="Internecine Avoider.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/tcp.llb/Internecine Avoider.vi"/>
 				<Item Name="LabVIEWSMTPClient.lvlib" Type="Library" URL="/&lt;vilib&gt;/smtpClient/LabVIEWSMTPClient.lvlib"/>
 				<Item Name="Longest Line Length in Pixels.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Longest Line Length in Pixels.vi"/>
-				<Item Name="LV timestamp to unix.vi" Type="VI" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/utils/LV timestamp to unix.vi"/>
 				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
-				<Item Name="LVMapReplaceAction.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVMapReplaceAction.ctl"/>
 				<Item Name="LVPositionTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVPositionTypeDef.ctl"/>
 				<Item Name="LVRangeTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRangeTypeDef.ctl"/>
 				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
 				<Item Name="Merge Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Merge Errors.vi"/>
-				<Item Name="Metrics.lvlib" Type="Library" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/metrics/Metrics.lvlib"/>
 				<Item Name="NI_FileType.lvlib" Type="Library" URL="/&lt;vilib&gt;/Utility/lvfile.llb/NI_FileType.lvlib"/>
 				<Item Name="NI_LVConfig.lvlib" Type="Library" URL="/&lt;vilib&gt;/Utility/config.llb/NI_LVConfig.lvlib"/>
 				<Item Name="NI_PackedLibraryUtility.lvlib" Type="Library" URL="/&lt;vilib&gt;/Utility/LVLibp/NI_PackedLibraryUtility.lvlib"/>
-				<Item Name="NI_WebServices.lvlib" Type="Library" URL="/&lt;vilib&gt;/wsapi/NI_WebServices.lvlib"/>
-				<Item Name="Normalize End Of Line.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Normalize End Of Line.vi"/>
 				<Item Name="Not A Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Not A Semaphore.vi"/>
 				<Item Name="Not Found Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Not Found Dialog.vi"/>
 				<Item Name="Obtain Semaphore Reference.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Obtain Semaphore Reference.vi"/>
@@ -532,7 +480,6 @@
 				<Item Name="Read JPEG File.vi" Type="VI" URL="/&lt;vilib&gt;/picture/jpeg.llb/Read JPEG File.vi"/>
 				<Item Name="Read Lines From File (with error IO).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Lines From File (with error IO).vi"/>
 				<Item Name="Read PNG File.vi" Type="VI" URL="/&lt;vilib&gt;/picture/png.llb/Read PNG File.vi"/>
-				<Item Name="Registry.lvlib" Type="Library" URL="/&lt;vilib&gt;/TheLabVIEWLab/PromVIEW/registry/Registry.lvlib"/>
 				<Item Name="Release Semaphore Reference.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Release Semaphore Reference.vi"/>
 				<Item Name="Release Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Release Semaphore.vi"/>
 				<Item Name="RemoveNamedSemaphorePrefix.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/RemoveNamedSemaphorePrefix.vi"/>
@@ -554,7 +501,6 @@
 				<Item Name="TCP Listen.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/tcp.llb/TCP Listen.vi"/>
 				<Item Name="Three Button Dialog CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog CORE.vi"/>
 				<Item Name="Three Button Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog.vi"/>
-				<Item Name="Trim Whitespace One-Sided.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace One-Sided.vi"/>
 				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
 				<Item Name="Unflatten Pixmap.vi" Type="VI" URL="/&lt;vilib&gt;/picture/pixmap.llb/Unflatten Pixmap.vi"/>
 				<Item Name="Unset Busy.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/cursorutil.llb/Unset Busy.vi"/>
@@ -572,41 +518,30 @@
 				<Item Name="Write JPEG File.vi" Type="VI" URL="/&lt;vilib&gt;/picture/jpeg.llb/Write JPEG File.vi"/>
 				<Item Name="Write Spreadsheet String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Spreadsheet String.vi"/>
 			</Item>
-			<Item Name="mscorlib" Type="VI" URL="mscorlib">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
-			<Item Name="System" Type="VI" URL="System">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
-			<Item Name="ws_runtime.dll" Type="Document" URL="ws_runtime.dll">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
 		</Item>
 		<Item Name="Spécifications de construction" Type="Build">
-			<Item Name="Reg Acqui Cryo v2.3" Type="EXE">
+			<Item Name="Reg Acqui Cryo v2.2" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
 				<Property Name="App_INI_aliasGUID" Type="Str">{472A1178-B24E-4B48-9C8D-E370C3CCE539}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{73EC2272-AD0B-4858-9592-D35A6AEC50E8}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
-				<Property Name="App_serverType" Type="Int">0</Property>
-				<Property Name="App_webService.count" Type="Int">1</Property>
-				<Property Name="App_webService[0].itemID" Type="Ref">/Poste de travail/RegAcquiCryo</Property>
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{8152C536-94DD-4913-9433-C414D9076E20}</Property>
-				<Property Name="Bld_buildSpecDescription" Type="Str">Reg Acqui Cryo v2.3</Property>
-				<Property Name="Bld_buildSpecName" Type="Str">Reg Acqui Cryo v2.3</Property>
+				<Property Name="Bld_buildSpecDescription" Type="Str">Reg Acqui Cryo v2.2</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">Reg Acqui Cryo v2.2</Property>
 				<Property Name="Bld_defaultLanguage" Type="Str">French</Property>
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">../NI_AB_PROJECTNAME</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{5EBD81BE-7B02-48CB-A0C9-E3BF581FE211}</Property>
-				<Property Name="Bld_version.build" Type="Int">3</Property>
+				<Property Name="Bld_version.build" Type="Int">2</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">2</Property>
-				<Property Name="Destination[0].destName" Type="Str">Reg Acqui Cryo v2.3.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../NI_AB_PROJECTNAME/Reg Acqui Cryo v2.3.exe</Property>
+				<Property Name="Destination[0].destName" Type="Str">Reg Acqui Cryo v2.2.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../NI_AB_PROJECTNAME/Reg Acqui Cryo v2.2.exe</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
 				<Property Name="Destination[1].destName" Type="Str">Répertoire de support</Property>
@@ -620,7 +555,7 @@
 				<Property Name="Destination[4].path" Type="Path">../NI_AB_PROJECTNAME/04_QLA</Property>
 				<Property Name="DestinationCount" Type="Int">5</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/Poste de travail/icone_ghetto.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{B4A81F61-7A44-41EE-93EA-235DB5663AA9}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{909C9DB7-94D1-431C-A2C4-8E19C66BBC1B}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/Poste de travail/01_MAIN.vi</Property>
@@ -666,28 +601,27 @@
 				<Property Name="Source[2].itemID" Type="Ref">/Poste de travail/LS336/020_CTRL_regul_LS336.vi</Property>
 				<Property Name="Source[2].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[2].type" Type="Str">VI</Property>
-				<Property Name="Source[20].destinationIndex" Type="Int">4</Property>
-				<Property Name="Source[20].itemID" Type="Ref">/Poste de travail/04_QLA/CONFIG_MENU.ini</Property>
+				<Property Name="Source[20].destinationIndex" Type="Int">1</Property>
+				<Property Name="Source[20].itemID" Type="Ref">/Poste de travail/liste_mail.txt</Property>
 				<Property Name="Source[20].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[21].destinationIndex" Type="Int">4</Property>
-				<Property Name="Source[21].itemID" Type="Ref">/Poste de travail/04_QLA/CONFIG_VISU.ini</Property>
+				<Property Name="Source[21].itemID" Type="Ref">/Poste de travail/04_QLA/CONFIG_MENU.ini</Property>
 				<Property Name="Source[21].sourceInclusion" Type="Str">Include</Property>
-				<Property Name="Source[22].destinationIndex" Type="Int">2</Property>
-				<Property Name="Source[22].itemID" Type="Ref">/Poste de travail/Pages web/visu_acqui_cryo.html</Property>
+				<Property Name="Source[22].destinationIndex" Type="Int">4</Property>
+				<Property Name="Source[22].itemID" Type="Ref">/Poste de travail/04_QLA/CONFIG_VISU.ini</Property>
 				<Property Name="Source[22].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[23].destinationIndex" Type="Int">2</Property>
-				<Property Name="Source[23].itemID" Type="Ref">/Poste de travail/Pages web/reg_acqui_cryo.html</Property>
+				<Property Name="Source[23].itemID" Type="Ref">/Poste de travail/Pages web/visu_acqui_cryo.html</Property>
 				<Property Name="Source[23].sourceInclusion" Type="Str">Include</Property>
-				<Property Name="Source[24].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[24].itemID" Type="Ref">/Poste de travail/LS336/LS336_REGUL_Heater_Retry.vi</Property>
-				<Property Name="Source[24].type" Type="Str">VI</Property>
+				<Property Name="Source[24].destinationIndex" Type="Int">2</Property>
+				<Property Name="Source[24].itemID" Type="Ref">/Poste de travail/Pages web/reg_acqui_cryo.html</Property>
+				<Property Name="Source[24].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[25].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[25].itemID" Type="Ref">/Poste de travail/Conf_Options.ini</Property>
-				<Property Name="Source[25].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[25].itemID" Type="Ref">/Poste de travail/LS336/LS336_REGUL_Heater_Retry.vi</Property>
+				<Property Name="Source[25].type" Type="Str">VI</Property>
 				<Property Name="Source[26].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[26].itemID" Type="Ref">/Poste de travail/RegAcquiCryo/Ressources Web/Get Metrics-Reg_acqui-cryo.vi</Property>
-				<Property Name="Source[26].sourceInclusion" Type="Str">TopLevel</Property>
-				<Property Name="Source[26].type" Type="Str">VI</Property>
+				<Property Name="Source[26].itemID" Type="Ref">/Poste de travail/Conf_Options.ini</Property>
+				<Property Name="Source[26].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[3].itemID" Type="Ref">/Poste de travail/LS336/021_Acquisition_LS336.vi</Property>
 				<Property Name="Source[3].sourceInclusion" Type="Str">Include</Property>
@@ -718,95 +652,90 @@
 				<Property Name="Source[9].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">27</Property>
 				<Property Name="TgtF_companyName" Type="Str">CNRS IAS</Property>
-				<Property Name="TgtF_fileDescription" Type="Str">Reg Acqui Cryo v2.3</Property>
-				<Property Name="TgtF_internalName" Type="Str">Reg Acqui Cryo v2.3</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2025 R. Zida CNRS IAS</Property>
-				<Property Name="TgtF_productName" Type="Str">Reg Acqui Cryo v2.3</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">Reg Acqui Cryo v2.2</Property>
+				<Property Name="TgtF_internalName" Type="Str">Reg Acqui Cryo v2.2</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2021 J. Hansotte CNRS IAS</Property>
+				<Property Name="TgtF_productName" Type="Str">Reg Acqui Cryo v2.2</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{C558027E-3FD7-45B1-834E-041B1C91E678}</Property>
-				<Property Name="TgtF_targetfileName" Type="Str">Reg Acqui Cryo v2.3.exe</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">Reg Acqui Cryo v2.2.exe</Property>
 			</Item>
-			<Item Name="Reg Acqui Cryo v2.3 Install" Type="Installer">
+			<Item Name="Reg Acqui Cryo v2.2 Install" Type="Installer">
 				<Property Name="Destination[0].name" Type="Str">Reg Acqui Cryo</Property>
 				<Property Name="Destination[0].parent" Type="Str">{3912416A-D2E5-411B-AFEE-B63654D690C0}</Property>
 				<Property Name="Destination[0].tag" Type="Str">{6395DAAE-EF8D-4E0F-88D1-FF3D5FC815D9}</Property>
 				<Property Name="Destination[0].type" Type="Str">userFolder</Property>
 				<Property Name="Destination[0].unlock" Type="Bool">true</Property>
 				<Property Name="DestinationCount" Type="Int">1</Property>
-				<Property Name="DistPart[0].flavorID" Type="Str">DefaultFull</Property>
-				<Property Name="DistPart[0].productID" Type="Str">{98057165-A203-4C19-889B-7F238CBC8B78}</Property>
-				<Property Name="DistPart[0].productName" Type="Str">NI System Web Server 2022 Q3</Property>
-				<Property Name="DistPart[0].upgradeCode" Type="Str">{FCF64B73-B7D4-4971-8F11-24BAF7CC3E6C}</Property>
-				<Property Name="DistPart[1].flavorID" Type="Str">DefaultFull</Property>
-				<Property Name="DistPart[1].productID" Type="Str">{87988CD8-A0A4-46AA-8F3C-F275B0F36475}</Property>
-				<Property Name="DistPart[1].productName" Type="Str">NI Web Server Deployment Support for LabVIEW 2022 64-bit</Property>
-				<Property Name="DistPart[1].upgradeCode" Type="Str">{0BF1F408-1F55-45E2-82B2-315982E3C668}</Property>
-				<Property Name="DistPart[2].flavorID" Type="Str">_full_</Property>
-				<Property Name="DistPart[2].productID" Type="Str">{F19060DD-AA3B-4C3D-8E47-5792E36DFF3A}</Property>
-				<Property Name="DistPart[2].productName" Type="Str">NI-488.2 Runtime 21.5</Property>
-				<Property Name="DistPart[2].upgradeCode" Type="Str">{357F6618-C660-41A2-A185-5578CC876D1D}</Property>
-				<Property Name="DistPart[3].flavorID" Type="Str">_full_</Property>
-				<Property Name="DistPart[3].productID" Type="Str">{32AD5200-879B-4D23-9785-747C4B19067E}</Property>
-				<Property Name="DistPart[3].productName" Type="Str">NI-Serial Runtime 21.5</Property>
-				<Property Name="DistPart[3].upgradeCode" Type="Str">{01D82F43-B48D-46FF-8601-FC4FAAE20F41}</Property>
-				<Property Name="DistPart[4].flavorID" Type="Str">_deployment_</Property>
-				<Property Name="DistPart[4].productID" Type="Str">{016644E7-BFD9-410F-902D-962614CB4E72}</Property>
-				<Property Name="DistPart[4].productName" Type="Str">NI-VISA Runtime 22.5</Property>
-				<Property Name="DistPart[4].upgradeCode" Type="Str">{8627993A-3F66-483C-A562-0D3BA3F267B1}</Property>
-				<Property Name="DistPart[5].flavorID" Type="Str">DefaultFull</Property>
-				<Property Name="DistPart[5].productID" Type="Str">{7489DE78-2B5D-4B22-8F68-E19B8F8B56F7}</Property>
-				<Property Name="DistPart[5].productName" Type="Str">NI LabVIEW Runtime 2022 Q3 Patch 6 (64-bit)</Property>
-				<Property Name="DistPart[5].SoftDep[0].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[0].productName" Type="Str">NI ActiveX Container (64-bit)</Property>
-				<Property Name="DistPart[5].SoftDep[0].upgradeCode" Type="Str">{1038A887-23E1-4289-B0BD-0C4B83C6BA21}</Property>
-				<Property Name="DistPart[5].SoftDep[1].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[1].productName" Type="Str">NI Deployment Framework 2022 (64-bit)</Property>
-				<Property Name="DistPart[5].SoftDep[1].upgradeCode" Type="Str">{E0D3C7F9-4512-438F-8123-E2050457972B}</Property>
-				<Property Name="DistPart[5].SoftDep[10].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[10].productName" Type="Str">NI TDM Streaming 22.3</Property>
-				<Property Name="DistPart[5].SoftDep[10].upgradeCode" Type="Str">{4CD11BE6-6BB7-4082-8A27-C13771BC309B}</Property>
-				<Property Name="DistPart[5].SoftDep[2].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[2].productName" Type="Str">NI Error Reporting 2020 (64-bit)</Property>
-				<Property Name="DistPart[5].SoftDep[2].upgradeCode" Type="Str">{785BE224-E5B2-46A5-ADCB-55C949B5C9C7}</Property>
-				<Property Name="DistPart[5].SoftDep[3].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[3].productName" Type="Str">NI LabVIEW Real-Time NBFifo 2022</Property>
-				<Property Name="DistPart[5].SoftDep[3].upgradeCode" Type="Str">{68688466-B146-325C-AC08-D6ADFE5A4205}</Property>
-				<Property Name="DistPart[5].SoftDep[4].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[4].productName" Type="Str">NI Logos 22.3</Property>
-				<Property Name="DistPart[5].SoftDep[4].upgradeCode" Type="Str">{5E4A4CE3-4D06-11D4-8B22-006008C16337}</Property>
-				<Property Name="DistPart[5].SoftDep[5].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[5].productName" Type="Str">NI LabVIEW Web Server 2022 (64-bit)</Property>
-				<Property Name="DistPart[5].SoftDep[5].upgradeCode" Type="Str">{5F449D4C-83B9-492E-986B-6B85A29C431D}</Property>
-				<Property Name="DistPart[5].SoftDep[6].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[6].productName" Type="Str">NI mDNS Responder 22.5</Property>
-				<Property Name="DistPart[5].SoftDep[6].upgradeCode" Type="Str">{9607874B-4BB3-42CB-B450-A2F5EF60BA3B}</Property>
-				<Property Name="DistPart[5].SoftDep[7].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[7].productName" Type="Str">Math Kernel Libraries 2017</Property>
-				<Property Name="DistPart[5].SoftDep[7].upgradeCode" Type="Str">{699C1AC5-2CF2-4745-9674-B19536EBA8A3}</Property>
-				<Property Name="DistPart[5].SoftDep[8].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[8].productName" Type="Str">Math Kernel Libraries 2020</Property>
-				<Property Name="DistPart[5].SoftDep[8].upgradeCode" Type="Str">{9872BBBA-FB96-42A4-80A2-9605AC5CBCF1}</Property>
-				<Property Name="DistPart[5].SoftDep[9].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[5].SoftDep[9].productName" Type="Str">NI VC2015 Runtime</Property>
-				<Property Name="DistPart[5].SoftDep[9].upgradeCode" Type="Str">{D42E7BAE-6589-4570-B6A3-3E28889392E7}</Property>
-				<Property Name="DistPart[5].SoftDepCount" Type="Int">11</Property>
-				<Property Name="DistPart[5].upgradeCode" Type="Str">{FB80C6B7-18E1-3FF4-99A2-719F62FACAD8}</Property>
-				<Property Name="DistPartCount" Type="Int">6</Property>
+				<Property Name="DistPart[0].flavorID" Type="Str">_full_</Property>
+				<Property Name="DistPart[0].productID" Type="Str">{94349BEA-18F2-46F0-AED9-73AAF6E51B7E}</Property>
+				<Property Name="DistPart[0].productName" Type="Str">NI-488.2 17.6 - Moteur d'exécution</Property>
+				<Property Name="DistPart[0].upgradeCode" Type="Str">{357F6618-C660-41A2-A185-5578CC876D1D}</Property>
+				<Property Name="DistPart[1].flavorID" Type="Str">_full_</Property>
+				<Property Name="DistPart[1].productID" Type="Str">{5270CDA8-6512-4F0E-8BAE-1CE3ECC2FDFD}</Property>
+				<Property Name="DistPart[1].productName" Type="Str">NI-Serial Runtime 17.5</Property>
+				<Property Name="DistPart[1].upgradeCode" Type="Str">{01D82F43-B48D-46FF-8601-FC4FAAE20F41}</Property>
+				<Property Name="DistPart[2].flavorID" Type="Str">_deployment_</Property>
+				<Property Name="DistPart[2].productID" Type="Str">{A0A2CF10-0C02-41DF-AC3F-1EBA24038C19}</Property>
+				<Property Name="DistPart[2].productName" Type="Str">NI-VISA 18.0 - Moteur d'exécution</Property>
+				<Property Name="DistPart[2].upgradeCode" Type="Str">{8627993A-3F66-483C-A562-0D3BA3F267B1}</Property>
+				<Property Name="DistPart[3].flavorID" Type="Str">DefaultFull</Property>
+				<Property Name="DistPart[3].productID" Type="Str">{FEB8324C-1913-4673-9B2E-89F3D074E0BD}</Property>
+				<Property Name="DistPart[3].productName" Type="Str">NI LabVIEW 2018 - Moteur d'exécution</Property>
+				<Property Name="DistPart[3].SoftDep[0].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[0].productName" Type="Str">Support des langues autres que l'anglais pour le moteur d'exécution de NI LabVIEW 2018.</Property>
+				<Property Name="DistPart[3].SoftDep[0].upgradeCode" Type="Str">{3C68D03D-EF38-41B5-9977-E27520759DD6}</Property>
+				<Property Name="DistPart[3].SoftDep[1].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[1].productName" Type="Str">Conteneur ActiveX NI</Property>
+				<Property Name="DistPart[3].SoftDep[1].upgradeCode" Type="Str">{1038A887-23E1-4289-B0BD-0C4B83C6BA21}</Property>
+				<Property Name="DistPart[3].SoftDep[10].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[10].productName" Type="Str">NI mDNS Responder 17.0</Property>
+				<Property Name="DistPart[3].SoftDep[10].upgradeCode" Type="Str">{9607874B-4BB3-42CB-B450-A2F5EF60BA3B}</Property>
+				<Property Name="DistPart[3].SoftDep[11].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[11].productName" Type="Str">NI Framework de déploiement 2018</Property>
+				<Property Name="DistPart[3].SoftDep[11].upgradeCode" Type="Str">{838942E4-B73C-492E-81A3-AA1E291FD0DC}</Property>
+				<Property Name="DistPart[3].SoftDep[12].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[12].productName" Type="Str">NI Rapport d'erreur 2018</Property>
+				<Property Name="DistPart[3].SoftDep[12].upgradeCode" Type="Str">{42E818C6-2B08-4DE7-BD91-B0FD704C119A}</Property>
+				<Property Name="DistPart[3].SoftDep[2].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[2].productName" Type="Str">Bibliothèques MKL 2017</Property>
+				<Property Name="DistPart[3].SoftDep[2].upgradeCode" Type="Str">{699C1AC5-2CF2-4745-9674-B19536EBA8A3}</Property>
+				<Property Name="DistPart[3].SoftDep[3].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[3].productName" Type="Str">Bibliothèques MKL 2018</Property>
+				<Property Name="DistPart[3].SoftDep[3].upgradeCode" Type="Str">{33A780B9-8BDE-4A3A-9672-24778EFBEFC4}</Property>
+				<Property Name="DistPart[3].SoftDep[4].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[4].productName" Type="Str">NI Logos 18.0</Property>
+				<Property Name="DistPart[3].SoftDep[4].upgradeCode" Type="Str">{5E4A4CE3-4D06-11D4-8B22-006008C16337}</Property>
+				<Property Name="DistPart[3].SoftDep[5].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[5].productName" Type="Str">NI TDM Streaming 18.0</Property>
+				<Property Name="DistPart[3].SoftDep[5].upgradeCode" Type="Str">{4CD11BE6-6BB7-4082-8A27-C13771BC309B}</Property>
+				<Property Name="DistPart[3].SoftDep[6].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[6].productName" Type="Str">Serveur Web de NI LabVIEW 2018</Property>
+				<Property Name="DistPart[3].SoftDep[6].upgradeCode" Type="Str">{0960380B-EA86-4E0C-8B57-14CD8CCF2C15}</Property>
+				<Property Name="DistPart[3].SoftDep[7].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[7].productName" Type="Str">NBFifo de NI LabVIEW 2018 Real-Time</Property>
+				<Property Name="DistPart[3].SoftDep[7].upgradeCode" Type="Str">{EF4708F6-5A34-4DBA-B12B-79CC2004E20B}</Property>
+				<Property Name="DistPart[3].SoftDep[8].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[8].productName" Type="Str">NI VC2010MSMs</Property>
+				<Property Name="DistPart[3].SoftDep[8].upgradeCode" Type="Str">{EFBA6F9E-F934-4BD7-AC51-60CCA480489C}</Property>
+				<Property Name="DistPart[3].SoftDep[9].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[3].SoftDep[9].productName" Type="Str">NI VC2015 Runtime</Property>
+				<Property Name="DistPart[3].SoftDep[9].upgradeCode" Type="Str">{D42E7BAE-6589-4570-B6A3-3E28889392E7}</Property>
+				<Property Name="DistPart[3].SoftDepCount" Type="Int">13</Property>
+				<Property Name="DistPart[3].upgradeCode" Type="Str">{3B195EBF-4A09-46E6-8EAD-931568C1344C}</Property>
+				<Property Name="DistPartCount" Type="Int">4</Property>
 				<Property Name="INST_autoIncrement" Type="Bool">true</Property>
-				<Property Name="INST_buildLocation" Type="Path">../builds/Reg Acqui Cryo v2.3</Property>
+				<Property Name="INST_buildLocation" Type="Path">../builds/Reg Acqui Cryo v2.2</Property>
 				<Property Name="INST_buildLocation.type" Type="Str">relativeToCommon</Property>
-				<Property Name="INST_buildSpecName" Type="Str">Reg Acqui Cryo v2.3 Install</Property>
+				<Property Name="INST_buildSpecName" Type="Str">Reg Acqui Cryo v2.2 Install</Property>
 				<Property Name="INST_defaultDir" Type="Str">{6395DAAE-EF8D-4E0F-88D1-FF3D5FC815D9}</Property>
-				<Property Name="INST_installerName" Type="Str">setup.exe</Property>
 				<Property Name="INST_language" Type="Int">12</Property>
-				<Property Name="INST_productName" Type="Str">Reg Acqui Cryo v2.3</Property>
-				<Property Name="INST_productVersion" Type="Str">2.2.2</Property>
-				<Property Name="INST_webService.count" Type="Int">1</Property>
-				<Property Name="INST_webService[0].itemID" Type="Ref">/Poste de travail/RegAcquiCryo</Property>
-				<Property Name="InstSpecBitness" Type="Str">64-bit</Property>
-				<Property Name="InstSpecVersion" Type="Str">22368015</Property>
+				<Property Name="INST_productName" Type="Str">Reg Acqui Cryo v2.2</Property>
+				<Property Name="INST_productVersion" Type="Str">2.2.1</Property>
+				<Property Name="InstSpecBitness" Type="Str">32-bit</Property>
+				<Property Name="InstSpecVersion" Type="Str">18008007</Property>
 				<Property Name="MSI_arpCompany" Type="Str">CNRS - IAS Station d'Étalonnage</Property>
-				<Property Name="MSI_arpContact" Type="Str">R.Zida</Property>
-				<Property Name="MSI_arpPhone" Type="Str">58557</Property>
+				<Property Name="MSI_arpContact" Type="Str">J.Hansotte</Property>
+				<Property Name="MSI_arpPhone" Type="Str">58592</Property>
 				<Property Name="MSI_arpURL" Type="Str">https://www.ias.u-psud.fr/fr/activites-techniques/station-d-etalonnage</Property>
 				<Property Name="MSI_autoselectDrivers" Type="Bool">true</Property>
 				<Property Name="MSI_bannerImageID" Type="Ref">/Poste de travail/Install2.bmp</Property>
@@ -823,9 +752,9 @@
 				<Property Name="RegDestCount" Type="Int">1</Property>
 				<Property Name="Source[0].dest" Type="Str">{6395DAAE-EF8D-4E0F-88D1-FF3D5FC815D9}</Property>
 				<Property Name="Source[0].File[0].dest" Type="Str">{6395DAAE-EF8D-4E0F-88D1-FF3D5FC815D9}</Property>
-				<Property Name="Source[0].File[0].name" Type="Str">Reg Acqui Cryo v2.3.exe</Property>
+				<Property Name="Source[0].File[0].name" Type="Str">Reg Acqui Cryo v2.2.exe</Property>
 				<Property Name="Source[0].File[0].Shortcut[0].destIndex" Type="Int">0</Property>
-				<Property Name="Source[0].File[0].Shortcut[0].name" Type="Str">Reg Acqui Cryo v2.3</Property>
+				<Property Name="Source[0].File[0].Shortcut[0].name" Type="Str">Reg Acqui Cryo v2.16</Property>
 				<Property Name="Source[0].File[0].Shortcut[0].subDir" Type="Str">Reg Acqui Cryo</Property>
 				<Property Name="Source[0].File[0].ShortcutCount" Type="Int">1</Property>
 				<Property Name="Source[0].File[0].tag" Type="Str">{C558027E-3FD7-45B1-834E-041B1C91E678}</Property>
@@ -850,8 +779,8 @@
 				<Property Name="Source[0].File[5].tag" Type="Ref">/Poste de travail/04_QLA/CONFIG_VISU.ini</Property>
 				<Property Name="Source[0].File[5].unlock" Type="Bool">true</Property>
 				<Property Name="Source[0].FileCount" Type="Int">6</Property>
-				<Property Name="Source[0].name" Type="Str">Reg Acqui Cryo v2.3</Property>
-				<Property Name="Source[0].tag" Type="Ref">/Poste de travail/Spécifications de construction/Reg Acqui Cryo v2.3</Property>
+				<Property Name="Source[0].name" Type="Str">Reg Acqui Cryo v2.2</Property>
+				<Property Name="Source[0].tag" Type="Ref">/Poste de travail/Spécifications de construction/Reg Acqui Cryo v2.2</Property>
 				<Property Name="Source[0].type" Type="Str">EXE</Property>
 				<Property Name="SourceCount" Type="Int">1</Property>
 			</Item>
