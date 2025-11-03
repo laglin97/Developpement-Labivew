@@ -1,0 +1,15 @@
+
+
+5000	Erreur dialogue série LS336
+5110	Erreur écriture fichier acqui LS336
+5120	Erreur écriture fichier distant LS336
+5200	Erreur copie de sauvegarde du fichier acquisition LS336
+
+6000	Erreur dialogue série LS224
+6110	Erreur écriture fichier acqui LS224
+6120	Erreur écriture fichier distant LS224
+6200	Erreur copie de sauvegarde du fichier acquisition LS224
+
+7000	Erreur dialogue ethernet avec compresseur CPA2870
+7110	Erreur écriture fichier acqui CPA2870
+7120	Erreur écriture fichier distant CPA2870
